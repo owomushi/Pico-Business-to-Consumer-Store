@@ -1,0 +1,53 @@
+How to Put Consumer Store on 
+Pico Pro/Business Headsets 
+Disclaimer: This is only switching the business store files to allow global consumer store to 
+work on a Business headset. This can be undone by factory resetting. All Business 
+headsets are now discontinued and no longer supported by Pico. To Get updates please 
+follow my YouTube channel or discord and you can then sideload the firmware when it 
+becomes available.  
+1. Factory Reset the Pico.  
+2. Go to “Settings” then “General” “factory reset” 
+
+3. After the headset reboots please setup the headset you can also connect Wi-Fi 
+4. Download the Business Switcher files from Owomushi.com  
+5. You should be Greeted with a screen that looks like this.  
+
+6. Now if you can go to “Settings” , “General” and “About”
+7. Click the Software version until you see developer appear. 
+8. Now we need to enable streaming assistant and disable business Things.  
+9. Click on “Developer” and “Business Settings” 
+ 
+ 
+ 
+ 
+10. Under “System Apps” Click “Customize Library”
+11. Disable Business Suite, Enable Streaming Assistant, Disable Business User Center, 
+Disable Business Store.  
+12. Please understand you will never see this again after you run the scripts. It is very 
+important to do this before you run the scripts from the pc.  
+13. Connect the pico to the pc now.  
+14. Open The download and click 2. “business to global store.” (usb install if not done) 
+15. You will see this pop open.
+16.  Then you will see this. 
+17. Drag the store.apk into the Pico. You will need this after every reboot. 
+18. Drag The Pico Folder to the Download folder in the Pico Headset 
+
+19. Once you do that put the Pico back on your head. 
+20. You will see Quick shortcuts in library.
+21. Go Down till you see the store and click on it to drop down more options to the store.
+ 22. Click on the fist store on the list where you see the white circle. 
+23. Then Click on the star to favorite it.
+ 24. Then click on try in the picture.  
+25. After this you can open quick short cuts and go to favorites.
+26.  Now your store will open after you click try.
+27. Next log in. 
+28. Then you put your password and email in and you can use the Pico store. 
+29. Now I show how to reinstall the store after reboot.  
+
+30. Click on file manager. And then APKs
+31. Install the apk.
+ 32. Open quick settings and favorites. And click try. And you should still be logged in. 
+
+ 
+ 
+Congratulations you have now unlocked the store to use on your Pico. 
